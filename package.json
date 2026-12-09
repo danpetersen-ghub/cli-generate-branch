@@ -1,0 +1,14 @@
+{
+  "name": "generate-branch",
+  "version": "1.0.0",
+  "description": "Interactive CLI wizard for generating Git branch names",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "generate-branch": "./bin/generate-branch.js",
+    "gb": "./bin/generate-branch.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
